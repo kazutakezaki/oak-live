@@ -1,0 +1,23 @@
+{
+  "name": "oak-live",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "node scripts/local.mjs",
+    "deploy": "npx wrangler deploy",
+    "dev:review": "node scripts/review-local.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kazutakezaki/oak-live.git"
+  }
+}

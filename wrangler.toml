@@ -1,0 +1,13 @@
+name = "oak-live"
+main = "src/worker.js"
+compatibility_date = "2026-12-06"
+[[durable_objects.bindings]]
+name = "MONITORS"
+class_name = "Monitor"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Monitor"]
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
